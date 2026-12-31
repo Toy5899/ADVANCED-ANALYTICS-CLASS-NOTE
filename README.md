@@ -158,6 +158,10 @@ My goal is to strengthen my technical skills, improve my problem-solving abiliti
 &#x20; \<b>Turning Data Into Insights. Turning Knowledge Into Skills. 🚀\</b>
 \</p>
 
+<p align="center">
+  ⭐ Thank you for visiting my repository!
+</p>
+
 
 
 ---
