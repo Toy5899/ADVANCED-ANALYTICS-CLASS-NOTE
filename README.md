@@ -1,52 +1,65 @@
+# 📊 Advanced Analytics & Machine Learning
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-Advanced%20Analytics-blue?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Machine-Learning-orange?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-Database%20Skills-blue?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Databricks-Data%20Science-red?style=for-the-badge&logo=databricks&logoColor=white" />
+</p>
+
+<p align="center">
+  <em>Learning • Practising • Building • Growing</em>
+</p>
+
+---
+
+## 👩‍💻 About This Repository
+
+Welcome to my **Advanced Analytics & Machine Learning Notes** repository!
+
+This repository documents my learning journey at **BrightLearn**, where I am developing my knowledge and practical skills in Advanced Analytics and Machine Learning.
+
+It serves as a personal knowledge base containing study notes, coding exercises, practical examples and explanations of important concepts.
+
+My focus is on understanding how data can be analysed, how machine learning algorithms work and how analytical techniques can be applied to real-world problems.
+
+---
+
+## 🎯 Learning Goals
+
+| Area | What I Aim to Learn |
+|---|---|
+| 📊 Advanced Analytics | Discover patterns, trends and insights |
+| 🤖 Machine Learning | Understand and apply ML algorithms |
+| 🐍 Python | Develop practical programming skills |
+| 🗄️ SQL | Retrieve and manipulate data |
+| 📈 Data Visualisation | Communicate insights effectively |
+| 🧠 Statistical Analysis | Understand data and relationships |
+
+---
+
+## 📚 Learning Modules
+
+### 📊 01. Advanced Analytics
+
+- Exploratory Data Analysis (EDA)
+- Data Cleaning and Preparation
+- Data Transformation
+- Descriptive Statistics
+- Inferential Statistics
+- Feature Engineering
+- Feature Selection
+- Statistical Analysis
+- Data Visualisation
+- Business Intelligence
+
+### 🤖 02. Machine Learning
+
+- Introduction to Machine Learning
+- Supervised Learning
+- Unsupervised Learning
+- Classification
+- Regression
+- Cl
 
 
-# 📘 Advanced Analytics & Machine Learning – Class Notes
-
-## 📌 About This Repository
-
-This repository contains my class notes from the **Advanced Analytics and Machine Learning programme at BrightLearn**.
-
-The purpose of this repository is to document what I learn during classes, organise important concepts, and track my learning progress.
-
-## 🎯 Learning Objectives
-
-- Develop advanced data analytics skills.
-- Improve Python programming knowledge.
-- Understand Pandas and NumPy.
-- Learn data visualisation using Matplotlib.
-- Understand machine learning concepts.
-- Strengthen analytical and problem-solving skills.
-
-## 🛠️ Tools and Technologies
-
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-
-## 📂 Repository Structure
-
-The repository contains:
-
-**Class Notes/**
-- Python Notes
-- Pandas Notes
-- NumPy Notes
-- Matplotlib Notes
-- Machine Learning Notes
-
-**README.md** – Overview of the repository.
-
-## 📈 Learning Progress
-
-This repository will be updated regularly with new class notes as I progress through the Advanced Analytics and Machine Learning programme.
-
-## 🎓 Institution
-
-**BrightLearn**
-
-Programme: Advanced Analytics and Machine Learning
-
-## 📝 Conclusion
-
-This repository serves as a record of my learning journey at BrightLearn, helping me organise and revise the concepts covered during my Advanced Analytics and Machine Learning classes.
